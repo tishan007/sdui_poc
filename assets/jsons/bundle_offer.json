@@ -1,0 +1,65 @@
+{
+  "type": "column",
+  "children": [
+    {
+      "type": "offer_card",
+      "title": "🔥 SSC Crash Course",
+      "image": "https://s3.ap-southeast-1.amazonaws.com/sit-bundle-offer/2025/05/24/39c8c6f1-543b-47bd-9f56-0dd4d27e7ada.jpeg",
+      "price": "৳499",
+      "action": {
+        "type": "navigate",
+        "route": "/course/ssc-crash"
+      }
+    },
+    {
+      "type": "offer_card",
+      "title": "📚 HSC Bundle Combo",
+      "image": "https://s3.ap-southeast-1.amazonaws.com/sit-bundle-offer/2025/05/18/05d0c988-91f3-4c4d-aaff-7879038102a6.png",
+      "price": "৳899",
+      "action": {
+        "type": "navigate",
+        "route": "/course/hsc-combo"
+      }
+    },
+    {
+      "type": "offer_card",
+      "title": "🔥 BCS Crash Course",
+      "image": "https://s3.ap-southeast-1.amazonaws.com/sit-bundle-offer/2025/05/18/a1c866cc-d4ff-48f9-a5f1-9b66f9cadbae.png",
+      "price": "৳499",
+      "action": {
+        "type": "navigate",
+        "route": "/course/ssc-crash"
+      }
+    },
+    {
+      "type": "offer_card",
+      "title": "📚 Admission Combo",
+      "image": "https://s3.ap-southeast-1.amazonaws.com/sit-bundle-offer/2025/05/18/a0d64fb8-4090-41f9-8f8c-4ea48bd63c32.png",
+      "price": "৳899",
+      "action": {
+        "type": "navigate",
+        "route": "/course/hsc-combo"
+      }
+    },
+    {
+      "type": "offer_card",
+      "title": "📚 New Bundle",
+      "image": "https://s3.ap-southeast-1.amazonaws.com/sit-bundle-offer/2025/05/18/05d0c988-91f3-4c4d-aaff-7879038102a6.png",
+      "price": "৳899",
+      "action": {
+        "type": "navigate",
+        "route": "/course/hsc-combo"
+      }
+    },
+    {
+      "type": "offer_card",
+      "title": "🔥 Offer Crash Course",
+      "image": "https://s3.ap-southeast-1.amazonaws.com/sit-bundle-offer/2025/05/18/a1c866cc-d4ff-48f9-a5f1-9b66f9cadbae.png",
+      "price": "৳499",
+      "action": {
+        "type": "navigate",
+        "route": "/course/ssc-crash"
+      }
+    }
+  ]
+}
